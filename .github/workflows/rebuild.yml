@@ -36,7 +36,7 @@ env:
 jobs:
   build_world:
     name: build_world ${{ inputs.version }}-${{ inputs.board }}-${{ inputs.subtarget }}
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-24.04-arm
     permissions:
       contents: write  # To push a branch
 
